@@ -353,15 +353,4 @@ Especificaciones:
     
   <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/d6d72926-ac83-4587-8d02-34ae4991243b" />
 
-  ## Conclusiones
-
-- _[El torque puede estimarse a partir de la corriente gracias a la relación τ = Kt·I.]_
-- _[Kt obtenido vs. hoja de datos y a qué se debe la diferencia.]_
-- _[Desempeño del control PI y limitaciones observadas.]_
-
-
-## Referencias
-
-- Hoja de datos del ACS712: https://www.allegromicro.com/-/media/files/datasheets/acs712-datasheet.pdf
-- Teleplot para VS Code: https://marketplace.visualstudio.com/items?itemName=alexnesnes.teleplot
-
+ 
